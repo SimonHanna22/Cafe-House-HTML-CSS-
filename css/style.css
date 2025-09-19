@@ -1,0 +1,818 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif; 
+}
+body{
+background-color: #e4e4e4;
+}
+.div1-container{
+    background-color: #222222;
+    width:100%;
+    height: 100vh;
+}
+.header{
+    width:100%;
+    height: 80px;
+    background-color: black;
+    position: relative;
+}
+.logo{
+    width:30px;
+    height: 40px;
+    margin-top: 20px;
+    margin-left: 10%;
+    vertical-align: bottom;
+
+}
+.logo-h2{
+    color: #c79c60;
+    font-size: 30px;
+    display: inline;
+    margin:0 10px;
+    vertical-align: middle;
+}
+.damion-regular {
+  font-family: "Damion", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.li-header{
+    float: right;
+    color: white;
+    list-style: none;
+
+}
+.li-header li{
+    display: inline-block;
+    font-weight: bold;
+    margin: 35px 70px 0px 0px;
+    padding: 0 2px;
+    font-size: 15px;
+    text-transform: uppercase;
+    position: relative;
+}
+.list-hover-header:hover{
+color: #c79c60;
+cursor: pointer;
+}
+.img-home-navv{
+    background:  url(../images/nav-underline.png) no-repeat ;
+
+    background-size: contain;
+    background-position: bottom;
+}
+.img-home-cafe{
+    width: 20px;
+    height: 30px;
+}
+.home-word{
+    color: #c79c60;
+}
+.search-input{
+    position: relative;
+    display: inline-block;
+}
+.search-input input{
+    width: 200px;
+    height: 30px;
+    border-radius: 20px;
+    border: none;
+    background-color: #c79c60c5;
+
+}
+.search-input i{
+    position: absolute;
+    color: white;
+    padding-left: 10px;
+    top: 8px;
+}
+.menu-dropdown{
+    width: 100px;
+    height: 120px;
+    background-color: #c79c60c7;
+    position: absolute;
+    top: 145%;
+    font-size: 13px;
+    left: -25px;
+    border-radius: 15px;
+    visibility: hidden;
+    z-index: 100;
+}
+.menu-p{
+    text-transform: capitalize;
+    color: wheat;
+    line-height: 39px;
+    text-align: center;
+    cursor: pointer;
+
+}
+.menu-list{
+margin-top: 10px;
+}
+.menu-hr{
+    width: 90%;
+    margin: auto;
+    background-color: #BCA88D;
+}
+.list-menuuu:hover .menu-dropdown{
+    visibility: visible;
+}
+
+.list-hover-header::after{
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 2px;
+    top: 100%;
+    left: 0;
+    background-color: #c79c60;
+}
+.list-hover-header:hover::after{
+    width: 100%;
+    transition: 0.7s;
+}
+
+/* ------------------ 3 img lamp------------------ */
+.lamp{
+    margin: auto;
+    margin-left: 250px;
+}
+/* -------------------------home content-------------------------- */
+.home-content{
+    width: 80%;
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+}
+.welcom-cafe-h2{
+    color: white;
+    font-size: 56px;
+    margin-top: 70px;
+}
+.house-cafe-h2{
+    color: #c79c60;
+    font-family: 'Times New Roman', serif;
+    text-transform: uppercase;
+    font-size: 60px;
+    font-weight: 100;
+    margin: 25px 0;
+}
+.home-p1{
+    color: #949494;
+    margin: 25px 0;
+}
+.btn-details{
+    width: 200px;
+    height: 50px;
+    border-radius: 10px;
+    background: url(../images/tm-brown-button.png) no-repeat ;
+    color: #c79c60;
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: 300;
+    cursor: pointer;
+    margin-top: 25px;
+}
+.table-set-img{
+width: 250px;
+height: 200px;
+float: right;
+margin-left: 150px;
+position: absolute;
+}
+/* -----------------------1st page done---------------------- */
+.div2-cont{
+    height: 100vh;
+    width: 100%;
+    overflow: auto;
+}
+.best-coffee-h2{
+    color: #c79c60;
+    font-size: 40px;
+    margin: 70px 0 0 150px;
+}
+.div-line{
+    width: 250px;
+    height: 2px;
+    background-color: #c79c60;
+    margin: 0 0 0 170px;
+}
+.best-div1{
+width: 30%;
+height: 320px;
+border: 1px solid #c79c60 ;
+border-radius: 20px;
+float: left;
+text-align: center;
+margin-top: 80px;
+padding: 30px 0;
+position: relative;
+}
+.best-container{
+    width: 80%;
+    margin: auto;
+}
+.best-div2{
+    margin: 80px 5% 0 5%;
+}
+.best-icon{
+    color: #c79c60;
+    font-size: 50px;
+    padding-bottom: 30px;
+}
+.best-div1 h3{
+    color: #222222;
+    font-size: 35px;
+padding-bottom: 30px;
+}
+.best-div1:hover h3{
+    color: white;
+}
+.best-div1 p{
+    color: #3b3b3b;
+padding-bottom: 30px;
+font-size: 15px;
+}
+.best-div1:hover p{
+color: black;
+}
+.best-div1 a{
+text-decoration: none;
+color: #a7824f;
+}
+.best-div1::after{
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    top:0;
+    left: 0;
+    background-color: #868686d3;
+    opacity: 0;
+    border-radius: 5%;
+    z-index: -1;
+}
+.best-div1:hover::after{
+    width: 100%;
+    height: 100%;
+opacity: 0.5;
+transition: 1s;
+}
+/* ---------------------2nd page done-------------------------- */
+.Popular-h2{
+    display: inline;
+    color: #c79c60;
+    font-size: 35px;
+}
+.popular-line{
+    width: 800px;
+height: 1px;
+background-color: #c79c60;
+text-align: center;
+margin: -9px 0 0 400px;
+}
+.Popular-div1{
+width: 30%;
+height: 250px;
+float: left;
+margin-top: 25px;
+padding: 30px 0;
+position: relative;
+}
+.Popular-div2{
+        margin: 25px 5% 0 5%;
+}
+.img1 img{
+    width: 100%;
+    height: 190px;
+}
+.img1{
+        position: relative;
+        
+}
+.popular-icons{
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0,0.5);
+    visibility: hidden;
+}
+.Popular-div1:hover .popular-icons{
+    visibility: visible;
+}
+.popular-icons h2{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 20px;
+}
+.popular-icons p{
+    color: #e4e4e4;
+    font-size: 15px;
+    text-align: center;
+    margin-top: 20px;
+}
+.popular-icons a i{
+     color: white;
+     text-align: center;
+     font-size: 30px;
+    padding: 20px 10px;
+    }
+.heart-icon{
+    margin-left: 110px;   
+}
+/* ---------------------------3rd page done-------------------- */
+.offer-div1{
+    height: 200px;
+    margin-top: 30px;
+}
+.offer-div2{
+        margin: 30px 5% 0 5%;
+}
+.offer-icon{
+color: #c79c60;
+font-size: 30px;
+display: inline;
+float: left;
+margin-left: 20px;
+margin-top: -10px;
+}
+.offer-div1 h3{
+    font-size: 23px;
+    margin-top: -10px;
+
+}
+.offer-div1 p{
+    padding: 0 10px;
+    line-height: 25px;
+}
+.what-we-offer{
+   color: #c79c60;
+    font-size: 40px;
+        margin: 40px 0 0 150px;
+}
+/* --------------------------4th page done-------------------- */
+.menu-img{
+    /* width: 250px; */
+    width: 100%;
+    height: 400px;
+    margin-top: 0px;
+}
+.daily-menu p{
+    font-size: 17px;
+    color: #222222;
+    margin: 90px 0 0 50px;
+}
+.menu-list{
+    margin: 70px 0 0 100px;
+    list-style-type: none;
+    color: #5a5959;
+}
+.menu-list li{
+    line-height: 50px;
+}
+.correct-icon{
+    color: #977749;
+    font-size: 20px;
+    margin-right: 10px;
+}
+.three-circles{
+    text-align: center;
+    margin-top: 20px;
+}
+.menu-3span{
+    float: right;
+    width: 250px;
+}
+.three-circles span{
+    width: 15px;
+    height: 15px;
+    display: inline-block;
+    border-radius: 50%;
+    background-color:#949494;
+    cursor: pointer;
+    margin-right:10px ;
+}
+.three-circles span:hover{
+    background-color: #c79c60be;
+}
+/* ------------------------5th section is done------------------- */
+.happy-img{
+    background-image: url(../images/cafe-in-raipur-13-jpg.webp);
+    height: 400px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin-top: 110px;
+    position: relative;
+}
+.happy-overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0,0.5);
+
+}
+.happy1{
+float: left;
+margin:140px 0 0 185px;
+color: white;
+text-align: center;
+}
+.happy-icon{
+font-size: 40px;
+color: #e7b670;
+}
+.happy1 h2{
+    font-size: 30px;
+    margin-top: 15px;
+}
+.happy1 p{
+        margin-top: 15px;
+
+}
+/* -----------------------------6th section is done------------------------- */
+.price-div{
+    width: 30%;
+    height: 400px;
+    border: 1px solid #c79c60ab ;
+    border-radius: 20px;
+    float: left;
+    text-align: center;
+    margin-top: 60px;
+    position: relative;
+}
+.price-div2{
+        margin: 60px 5% 0 5%;
+}
+.circle{
+    border: #977749 1px solid;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-top: 30px;
+    margin-left: 110px;
+}
+.circle:hover{
+        border: #705836 1px solid;
+}
+.price-div h2{
+    color: #3b3b3b;
+    margin-top: 30px;
+
+}
+.price-div:hover h2{
+    color: white;
+}
+.circle h3{
+    color: #575757;
+    font-size: 20px;
+    margin-top: 15px;    
+}
+.price-div:hover .circle h3{
+    color: black;
+}
+.circle h3 strong{
+    font-size: 30px;
+}
+.price-div p{
+    margin-top: 30px;
+    color: #5a5959;
+
+}
+.btn-order-now{
+    width: 200px;
+    height: 50px;
+    border-radius: 10px;
+    background: url(../images/tm-brown-button.png) no-repeat ;
+    color: #c79c60;
+    margin-top: 37px;
+    border: none;
+    font-size: 25px;
+}
+
+.price-div::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0;
+    top:0;
+    left: 0;
+    background: url(../images/cappucino.webp) no-repeat;
+    opacity: 0;
+    border-radius: 5%;
+    z-index: -1;
+}
+
+.price-div:hover::after{
+    width: 100%;
+    height: 100%;
+opacity: 0.5;
+transition: 1.5s;
+}
+
+/* -----------------------------7th section is done------------------------- */
+.last-back-img{
+    background-image: url(../images/3dfcc0f5-c423-49a1-8a6b-1fb9f6183734.jpg);
+    height: 400px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin-top: 110px;
+    position: relative;
+}
+
+.special-parent1{
+text-align: left;
+margin-top: 110px ;
+padding: 30px 0px 30px 100px;
+float: left;
+color: white;
+}
+
+.imggg{
+        width: 100px;
+height: 100px;
+border: 1px solid #c79c60 ;
+border-radius: 50%;
+position: relative;
+}
+.two-special h2{
+font-size: 35px;
+margin-right: 100px;
+}
+.two-special h3{
+    color: #BCA88D;
+    font-size: 25px;
+
+}
+
+.special-container{
+    width: 80%;
+    overflow: auto;
+    margin: auto;
+    margin-left: 150px;
+}
+
+.hhh-div{
+    float:right;
+    padding-top: 10px;
+    margin-right: 50px;
+}
+.special-content{
+    width: 400px;
+    margin: 20px 0 0 10px;
+font-size: 17px;
+line-height: 23px;
+}
+
+/* -----------------------------8th section is done------------------------------- */
+.our-team-h2 {
+    text-align: center;
+    color: #c79c60;
+    font-size: 50px;
+    margin-top: 25px;
+}
+.our-team-line{
+    width: 100px;
+    height: 2px;
+    background-color: #c79c60;
+    margin: auto;
+}
+.team1{
+    float: left;
+    width: 30%;
+    text-align: center;
+    border-radius: 15px;
+    padding: 18px 14px;
+    margin-top: 55px;
+    background-color:#c5c4c4;
+    position: relative;
+}
+.team2{
+    margin: 0px 5%;
+    margin-top: 55px;
+
+}
+.team-img{
+    width: 90%;
+    margin: auto;
+    position: relative;
+}
+.team-img img{
+    width: 100%;
+}
+.team-icons{
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0,0.5);
+    visibility: hidden;
+}
+.team1:hover .team-icons{
+    visibility: visible;
+}
+.team-icons a{
+    display: block;
+    width: 40px;
+    height: 40px;
+    background-color:#c79c60;
+    color: white;
+    margin-left: auto;
+}
+.team-icons a i{
+    line-height: 40px;
+}
+.team-info h2{
+    color: #575757;
+    margin: 20px 0px;
+}
+.team-info p{
+    color: #949494;
+    text-transform: uppercase;
+}
+.team1:hover .team-info h2{
+    color: #3b3b3b;
+}
+.team1:hover .team-info p{
+    color: white;
+}
+.team1::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgba(151, 150, 150, 0.3);
+
+}
+.team1:hover::after{
+    height: 100%;
+    width: 100%;
+    transition: 0.7s;
+    border-radius: 15px;
+}
+/* ----------------------------9th section is done-------------------------- */
+.resent-h2{
+    margin-top: 0px;
+}
+.div1-resent{
+    width: 30%;
+    height: 500px;
+    border: #a7824f 1px solid;
+    border-radius: 15px;
+    margin-top: 22px;
+    float: left;
+    text-align: center;
+    position: relative;
+}
+.div2-resent{
+margin: 22px 5% 0 5%;
+}
+.div1-resent img{
+    border-radius: 15px;
+    margin-top: 15px;
+    width: 290px;
+    height: 200px;
+}
+.resent-icons{
+    margin-top: 20px;
+}
+.resent-icons i{
+    color: #705836;
+    padding-right: 3px;
+}
+.resent-icons a{
+    text-decoration: none;
+    margin-left: 10px;
+
+}
+.words-a{
+    color: #3b3b3b;
+}
+.open-color{
+    color: green;
+}
+.close-color{
+    color: red;
+}
+.div1-resent h2{
+    color: #c79c60;
+    margin-top: 20px;
+    font-size: 35px;
+}
+.div1-resent p{
+    color: #949494;
+    margin: 20px 0;
+    padding: 0 20px;
+    
+}
+.resent-read{
+    color: #3b3b3b;
+    text-decoration: none;
+}
+.div1-resent:hover h2{
+    color: #977749;
+}
+.div1-resent:hover p{
+    color: #3b3b3b;
+}
+.div1-resent:hover .resent-read{
+    color: black;
+}
+.div1-resent::after{
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgba(151, 150, 150, 0.2);
+}
+.div1-resent:hover::after{
+    width: 100%;
+    height: 100%;
+    transition: 1s;
+    border-radius: 15px;
+}
+
+
+.div1-resent::before{
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    bottom: 0;
+    right: 0;
+    background-color: rgba(151, 150, 150, 0.2);
+}
+.div1-resent:hover::before{
+    width: 100%;
+    height: 100%;
+    transition: 1s;
+    border-radius: 15px;
+}
+.last-divv{
+    height: 900px;
+}
+/* -------------------------------10th section is done-------------------------------- */
+.footer{
+    width: 100%;
+    height: 350px;
+    background-color: #222222;
+    text-align: center;
+    margin: auto;
+}
+.footer img{
+    width: 300px;
+    height: 200px;
+    border-radius: 20px;
+    margin: auto;
+}
+.table-set-last{
+    position: absolute;
+    text-align: center;
+    display: block;
+    margin-top: 570px;
+    margin-left: 60px;
+    width: 70%;
+    height: 450px;
+    
+}
+.last-icons{
+padding-top: 230px;
+}
+.icons-back{
+    width: 35px;
+    height: 35px;
+    text-align: center;
+    background-color: #505050;
+    color: white;
+    font-size: 18px;
+    border-radius: 2px;
+    padding-top: 9px;
+    display: inline-block;
+    margin-left: 10px;
+    cursor: pointer;
+}
+.div-copyright{
+    margin-top: 30px;
+    color: #c5c4c4;
+    font-size: 13px;
+}
+.icons-back:hover{
+    background-color: #3b3b3b;
+    color: #e4e2e2;
+}
+/* -------------------------------LAST-BUT-NOT-LEAST---------------------------- */
